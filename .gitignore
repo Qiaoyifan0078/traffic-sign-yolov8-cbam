@@ -1,0 +1,42 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dataset (large, download separately)
+data/GTSRB/
+data/gtsrb_yolo/images/
+data/gtsrb_yolo/labels/
+
+# Training outputs (can re-run train.py)
+runs/
+
+# Temp / test
+test_results/
+*.zip
+kaggle_upload.zip
+*.log
+training_log.txt
+
+# Generated scripts
+_gen_*.py
+_run_*.py
+_start_*.py
+_update_*.py
+_write_*.py
+_fix_*.py
